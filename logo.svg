@@ -1,0 +1,35 @@
+<svg width="900" height="260" viewBox="0 0 900 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Vite &amp; Gourmand - Restaurant Gastronomique">
+  
+  <!-- Colors -->
+  <!-- Noir: #0F0F0F | Or: #C6A75E -->
+
+  <!-- Symbol -->
+  <g transform="translate(90,70)">
+    <!-- Plate -->
+    <circle cx="60" cy="60" r="46" fill="none" stroke="#0F0F0F" stroke-width="3"></circle>
+    <circle cx="60" cy="60" r="30" fill="none" stroke="#0F0F0F" stroke-width="1.5"></circle>
+
+    <!-- Star -->
+    <path d="M60 20 
+             L66 46 
+             L92 46 
+             L70 60 
+             L78 86 
+             L60 70 
+             L42 86 
+             L50 60 
+             L28 46 
+             L54 46 Z" fill="#C6A75E"></path>
+  </g>
+
+  <!-- Name -->
+  <text x="220" y="120" font-family="Georgia, 'Times New Roman', serif" font-size="56" letter-spacing="2" fill="#0F0F0F">
+    VITE &amp; GOURMAND
+  </text>
+
+  <!-- Subtitle -->
+  <text x="224" y="168" font-family="Georgia, 'Times New Roman', serif" font-size="18" letter-spacing="4" fill="#0F0F0F">
+    MAISON GASTRONOMIQUE
+  </text>
+
+</svg>
